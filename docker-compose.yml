@@ -1,0 +1,9 @@
+services:
+  attendance-app:
+    build: .
+    container_name: team-attendance-portal
+    ports:
+      - "8085:8080"
+    volumes:
+      - ./data:/app/data
+    restart: always
